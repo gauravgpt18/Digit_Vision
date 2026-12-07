@@ -220,7 +220,7 @@ def smart_preprocess_digit(pil_img, invert_mode="Auto", thicken_strokes=True):
 st.markdown("""
 <div class="hero-box">
     <h1 class="hero-title">DigitVision AI</h1>
-    <p class="hero-subtitle">Smart Auto-Centering Handwritten Digit Recognition powered by K-Nearest Neighbors (KNN)</p>
+    <p class="hero-subtitle">Smart Auto-Centering Handwritten Digit Recognition powered by Gaurav Gupta</p>
 </div>
 """, unsafe_allow_html=True)
 
